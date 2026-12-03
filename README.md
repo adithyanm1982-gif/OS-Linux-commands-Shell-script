@@ -1,6 +1,9 @@
 # OS-Linux-commands-Shell-scripting
 Operating systems Lab exercise
 
+### DEVELOPER: ADITHYA NM
+### REG NO: 212225040011
+
 # Linux commands-Shell scripting
 Linux commands-Shell scripting
 
