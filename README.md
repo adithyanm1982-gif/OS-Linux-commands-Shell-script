@@ -1,12 +1,13 @@
 # OS-Linux-commands-Shell-scripting
 Operating systems Lab exercise
+
 # Linux commands-Shell scripting
 Linux commands-Shell scripting
 
-# AIM:
+## AIM:
 To practice Linux Commands and Shell Scripting
 
-# DESIGN STEPS:
+## DESIGN STEPS:
 
 ### Step 1:
 
@@ -18,10 +19,11 @@ Execute the following commands
 
 ### Step 3:
 
-Testing the commands for the desired output. 
+Testing the commands for the desired output.
 
-# COMMANDS:
-### Create the following files file1, file2 as follows:
+## COMMANDS:
+Create the following files file1, file2 as follows:
+
 cat > file1
 ```
 chanchal singhvi
@@ -30,6 +32,7 @@ s.n. dasgupta
 sumit chakrobarty
 ^d
 ```
+
 cat > file2
 ```
 anil aggarwal
@@ -39,38 +42,40 @@ lalit chowdury
 s.n. dasgupta
 ^d
 ```
-### Display the content of the files
+
+## Display the content of the files
 cat < file1
-## OUTPUT
 
-
-
+### OUTPUT
+437457677-967a622c-6563-4855-ab6e-bd33f3e1a973 (i1)
 cat < file2
-## OUTPUT
 
+### OUTPUT
+437457779-9cb30c01-6ca1-4508-b567-920317d92ce7 - i2
 
-# Comparing Files
+## Comparing Files
 cmp file1 file2
-## OUTPUT
- 
+
+### OUTPUT
+437457912-356f08aa-5611-4bb9-bc5e-02c43c13d403 - i3
 comm file1 file2
- ## OUTPUT
 
- 
+### OUTPUT
+437458025-9b4f494f-3764-4004-89a7-b6554328d7c4 - i4
 diff file1 file2
-## OUTPUT
 
-
+### OUTPUT
+437458079-dfe29c5f-7b65-4a49-b361-9bd4c5cb9430 - i5
 #Filters
 
-### Create the following files file11, file22 as follows:
-
+## Create the following files file11, file22 as follows:
 cat > file11
 ```
 Hello world
 This is my world
 ^d
 ```
+
 cat > file22
 ```
 1001 | Ram | 10000 | HR
@@ -78,71 +83,57 @@ cat > file22
 1003 | Joe |  7000 | Developer
 ^d
 ```
-
-
 cut -c1-3 file11
-## OUTPUT
 
-
-
-
+### OUTPUT
+437458179-f1d13611-bbec-432e-b9cb-85ffb7538742 - i6
 cut -d "|" -f 1 file22
-## OUTPUT
 
-
-
+### OUTPUT
+437458250-be89e8ec-8d82-46ca-90f7-516446ea7551 - i7
 cut -d "|" -f 2 file22
-## OUTPUT
 
+### OUTPUT
+437458334-06251dfd-c2e1-4033-b83c-699161f82a7d - i8
+cat < newfile
 
-cat < newfile 
 ```
 Hello world
 hello world
 ^d
-````
-cat > newfile 
-Hello world
-hello world
- 
-grep Hello newfile 
-## OUTPUT
+```
 
+cat > newfile Hello world hello world
 
+grep Hello newfile
 
-grep hello newfile 
-## OUTPUT
+### OUTPUT
+437458430-027acbdf-56a3-46b0-862e-dadefb65295a -i9
+grep hello newfile
 
+### OUTPUT
+437458510-66c88133-9569-4d73-a191-9b74b320b70c -i10
+grep -v hello newfile
 
-
-
-grep -v hello newfile 
-## OUTPUT
-
-
-
+### OUTPUT
+437458605-54d7af23-a79e-46cb-b549-57664f1d5c57 - i11
 cat newfile | grep -i "hello"
-## OUTPUT
 
-
-
-
+### OUTPUT
+437458711-415d2950-f5c4-4d72-9a82-4eada399247b -i12
 cat newfile | grep -i -c "hello"
-## OUTPUT
 
-
-
-
+### OUTPUT
+437458787-45757001-bf07-41a0-9ca0-f7d1ed2b84ab - i13
 grep -R ubuntu /etc
-## OUTPUT
 
+### OUTPUT
+437458863-41e662bb-ca4d-4dd5-94e5-10cf130c572d - i14
+grep -w -n world newfile
 
-
-grep -w -n world newfile   
-## OUTPUT
-
-
-cat < newfile 
+### OUTPUT
+437458939-2959a482-0122-46d1-9c2b-bcf9d17cc219 - i15
+cat < newfile
 ```
 Hello world
 hello world
@@ -160,64 +151,55 @@ Linux is world number 1
 Unix is predecessor
 Linux is best in this World
 ^d
- ```
-egrep -w 'Hello|hello' newfile 
-## OUTPUT
+```
+egrep -w 'Hello|hello' newfile
 
+### OUTPUT
+437463455-78d128c6-04bc-40c6-bf8e-d8abbf76b086 - i16
+egrep -w '(H|h)ello' newfile
 
+### OUTPUT
+437463537-4bf9423d-4115-4702-b77d-652036301cc0 - i17
+egrep -w '(H|h)ell[a-z]' newfile
 
-egrep -w '(H|h)ello' newfile 
-## OUTPUT
+### OUTPUT
+437463627-14924440-952c-480e-83e3-68d0742c897f - 18
+egrep '(^hello)' newfile
 
+### OUTPUT
+437463736-1d2da7f4-7edd-4697-a5ab-08b3b15cbe93 - i19
+egrep '(world$)' newfile
 
+### OUTPUT
+437463805-f8d8366d-ded2-41eb-83e4-ebdfba968dd2 - i20
+egrep '(World$)' newfile
 
-egrep -w '(H|h)ell[a-z]' newfile 
-## OUTPUT
+### OUTPUT
+437463872-3c0717c6-f676-4ea9-b28f-8850ea51a52c - i21
+egrep '((W|w)orld$)' newfile
 
+### OUTPUT
+437463953-f9c9d21b-2bc4-4b7d-8585-ac393785db8b -i22
+egrep '[1-9]' newfile
 
+### OUTPUT
+437464029-df7c6665-f757-49cb-ac27-e218c651c7fe -i23
+egrep 'Linux.*world' newfile
 
+### OUTPUT
+437464120-e6f5f5cc-1313-415b-babd-30bf5c4828b9 -i24
+egrep 'Linux.*World' newfile
 
-egrep '(^hello)' newfile 
-## OUTPUT
-
-
-
-egrep '(world$)' newfile 
-## OUTPUT
-
-
-
-egrep '(World$)' newfile 
-## OUTPUT
-
-
-egrep '((W|w)orld$)' newfile 
-## OUTPUT
-
-
-
-egrep '[1-9]' newfile 
-## OUTPUT
-
-
-
-egrep 'Linux.*world' newfile 
-## OUTPUT
-
-
-egrep 'Linux.*World' newfile 
-## OUTPUT
-
-
+### OUTPUT
+437464182-af4ce7ef-128f-4e4a-b1c9-6fe459f9cc59 -i25
 egrep l{2} newfile
-## OUTPUT
 
-
-
+### OUTPUT
+437464298-b8033a58-9387-4802-8ae1-e082b998bf40 -i26
 egrep 's{1,2}' newfile
-## OUTPUT 
 
-
+### OUTPUT
+437464408-31237cb8-66ad-42f9-a942-5bd7478096c1 -i27
 cat > file23
 ```
 1001 | Ram | 10000 | HR
@@ -230,98 +212,68 @@ cat > file23
 1001 | Ram | 10000 | HR
 ^d
 ```
-
-
 sed -n -e '3p' file23
-## OUTPUT
 
-
-
+### OUTPUT
+437489915-7b94549c-1754-4c4c-8d1c-3b4ef4057d90 -i28
 sed -n -e '$p' file23
-## OUTPUT
 
+### OUTPUT
+437489999-d6c1017b-dcfe-4ba2-9968-6fd515f70ccc -i29
+sed -e 's/Ram/Sita/' file23
 
+### OUTPUT
+437490090-defc7fe9-c3e9-43e5-9466-e52556533f6e -i30
+sed -e '2s/Ram/Sita/' file23
 
-sed  -e 's/Ram/Sita/' file23
-## OUTPUT
+### OUTPUT
+437490189-592fe0f8-f473-480d-afae-21201455bd13 -i31
+sed '/tom/s/5000/6000/' file23
 
-
-
-sed  -e '2s/Ram/Sita/' file23
-## OUTPUT
-
-
-
-sed  '/tom/s/5000/6000/' file23
-## OUTPUT
-
-
-
+### OUTPUT
 sed -n -e '1,5p' file23
-## OUTPUT
 
-
-
+### OUTPUT
 sed -n -e '2,/Joe/p' file23
-## OUTPUT
 
-
-
-
+### OUTPUT
 sed -n -e '/tom/,/Joe/p' file23
-## OUTPUT
 
+### OUTPUT
+seq 10
 
-
-seq 10 
-## OUTPUT
-
-
-
+### OUTPUT
 seq 10 | sed -n '4,6p'
-## OUTPUT
 
-
-
+### OUTPUT
 seq 10 | sed -n '2,~4p'
-## OUTPUT
 
-
-
+### OUTPUT
 seq 3 | sed '2a hello'
-## OUTPUT
 
-
-
+### OUTPUT
 seq 2 | sed '2i hello'
-## OUTPUT
 
-
+### OUTPUT
 seq 10 | sed '2,9c hello'
-## OUTPUT
 
-
+### OUTPUT
 sed -n '2,4{s/^/$/;p}' file23
-## OUTPUT
 
-
-
+### OUTPUT
 sed -n '2,4{s/$/*/;p}' file23
 
-
-#Sorting File content
-cat > file21
+#Sorting File content cat > file21
 ```
 1001 | Ram | 10000 | HR
 1002 | tom |  5000 | Admin
 1003 | Joe |  7000 | Developer
 1005 | Sam |  5000 | HR
 1004 | Sit |  7000 | Dev
-``` 
+```
 sort file21
-## OUTPUT
 
-
+### OUTPUT
 cat > file22
 ```
 1001 | Ram | 10000 | HR
@@ -330,91 +282,78 @@ cat > file22
 1003 | Joe |  7000 | Developer
 1005 | Sam |  5000 | HR
 1004 | Sit |  7000 | Dev
-``` 
+```
 uniq file22
-## OUTPUT
 
-
-
+### OUTPUT
 #Using tr command
 
 cat file23 | tr [:lower:] [:upper:]
- ## OUTPUT
 
+### OUTPUT
 cat < urllist.txt
 ```
 www. yahoo. com
 www. google. com
 www. mrcet.... com
 ^d
- ```
+```
 cat > urllist.txt
+
 ```
 www. yahoo. com
 www. google. com
 www. mrcet.... com
- ```
 cat urllist.txt | tr -d ' '
- ## OUTPUT
+```
 
-
- 
+### OUTPUT
 cat urllist.txt | tr -d ' ' | tr -s '.'
-## OUTPUT
 
+### OUTPUT
+#Backup commands tar -cvf backup.tar *
 
-
-#Backup commands
-tar -cvf backup.tar *
-## OUTPUT
-
-
+### OUTPUT
 mkdir backupdir
- 
+
 mv backup.tar backupdir
 
 cd backupdir
- 
+
 tar -tvf backup.tar
-## OUTPUT
 
-
+### OUTPUT
 tar -xvf backup.tar
-## OUTPUT
 
+### OUTPUT
 gzip backup.tar
 
 ls .gz
-## OUTPUT
- 
-gunzip backup.tar.gz
-## OUTPUT
 
- 
-# Shell Script
+### OUTPUT
+gunzip backup.tar.gz
+
+### OUTPUT
+Shell Script
 ```
 echo '#!/bin/sh' > my-script.sh
 echo 'echo Hello World‘; exit 0 >> my-script.sh
+chmod 755 my-script.sh ./my-script.sh
 ```
-chmod 755 my-script.sh
-./my-script.sh
-## OUTPUT
 
- 
+### OUTPUT
 cat << stop > herecheck.txt
 ```
 hello in this world
 i cant stop
 for this non stop movement
 stop
+cat herecheck.txt
 ```
 
-cat herecheck.txt
-## OUTPUT
-
-
-cat < scriptest.sh 
-```bash
+### OUTPUT
+cat < scriptest.sh
+```
 \#!/bin/sh
 echo “File name is $0 ”
 echo "File name is " `basename $0`
@@ -427,10 +366,10 @@ echo 'The $\# is ' $1#
 echo 'The $$ is ' $$
 ps
 ^d
- ```
+```
 
-cat scriptest.sh 
-```bash
+cat scriptest.sh
+```
 \#!/bin/sh
 echo “File name is $0 ”
 echo "File name is " `basename $0`
@@ -443,36 +382,30 @@ echo 'The $\# is ' $\#
 echo 'The $$ is ' $$
 ps
 ```
- 
 chmod 777 scriptest.sh
- 
+
 ./scriptest.sh 1 2 3
 
-## OUTPUT
-
- 
+### OUTPUT
 ls file1
-## OUTPUT
+
+### OUTPUT
+echo $?
+
+### OUTPUT
+./one bash: ./one: Permission denied
 
 echo $?
-## OUTPUT 
-./one
-bash: ./one: Permission denied
- 
-echo $?
-## OUTPUT 
- 
+
+### OUTPUT
 abcd
- 
+
 echo $?
- ## OUTPUT
 
-
- 
-# mis-using string comparisons
-
-cat < strcomp.sh 
-```bash
+### OUTPUT
+mis-using string comparisons
+cat < strcomp.sh
+```
 \#!/bin/bash
 val1=baseball
 val2=hockey
@@ -485,8 +418,8 @@ fi
 ^d
 ```
 
-cat strcomp.sh 
-```bash
+cat strcomp.sh
+```
 \#!/bin/bash
 val1=baseball
 val2=hockey
@@ -497,19 +430,16 @@ else
 echo "$val1 is less than $val2"
 fi
 ```
-##OUTPUT
-
-
+### OUTPUT
 
 chmod 755 strcomp.sh
- 
-./strcomp.sh 
-## OUTPUT
 
+./strcomp.sh
 
-# check file ownership
-cat < psswdperm.sh 
-```bash
+### OUTPUT
+check file ownership
+cat < psswdperm.sh
+```
 \#!/bin/bash
 if [ -O /etc/passwd ]
 then
@@ -520,8 +450,8 @@ fi
 ^d
 ```
 
-cat psswdperm.sh 
-```bash
+cat psswdperm.sh
+```
 /#!/bin/bash
 if [ -O /etc/passwd ]
 then
@@ -529,13 +459,13 @@ echo “You are the owner of the /etc/passwd file”
 else
 echo “Sorry, you are not the owner of the /etc/passwd file”
 fi
- ```
+```
 ./psswdperm.sh
-## OUTPUT
 
-# check if with file location
-cat>ifnested.sh 
-```bash
+### OUTPUT
+check if with file location
+cat>ifnested.sh
+```
 \#!/bin/bash
 if [ -e $HOME ]
 then
@@ -555,7 +485,8 @@ echo “Sorry, the object does not exist”
 fi
 ^d
 ```
-cat ifnested.sh 
+
+cat ifnested.sh
 ```
 \#!/bin/bash
 if [ -e $HOME ]
@@ -575,15 +506,12 @@ else
 echo “Sorry, the object does not exist”
 fi
 ```
+./ifnested.sh
 
-./ifnested.sh 
-## OUTPUT
-
-
-
-# using numeric test comparisons
-cat > iftest.sh 
-```bash
+### OUTPUT
+using numeric test comparisons
+cat > iftest.sh
+```
 \#!/bin/bash
 val1=10
 val2=11
@@ -600,9 +528,8 @@ fi
 ^d
 ```
 
-
-cat iftest.sh 
-```bash
+cat iftest.sh
+```
 \#!/bin/bash
 val1=10
 val2=11
@@ -617,15 +544,13 @@ else
 echo “The values are different”
 fi
 ```
-
 $ chmod 755 iftest.sh
- 
-$ ./iftest.sh 
-##OUTPUT
 
-# check if a file
-cat > ifnested.sh 
-```bash
+$ ./iftest.sh ##OUTPUT
+
+### check if a file
+cat > ifnested.sh
+```
 \#!/bin/bash
 if [ -e $HOME ]
 then
@@ -646,8 +571,8 @@ fi
 ^d
 ```
 
-cat ifnested.sh 
-```bash
+cat ifnested.sh
+```
 \#!/bin/bash
 if [ -e $HOME ]
 then
@@ -666,15 +591,13 @@ else
 echo “Sorry, the object does not exist”
 fi
 ```
-
 $ chmod 755 ifnested.sh
- 
-$ ./ifnested.sh 
-##OUTPUT
 
-# looking for a possible value using elif
-cat elifcheck.sh 
-```bash
+$ ./ifnested.sh ##OUTPUT
+
+### looking for a possible value using elif
+cat elifcheck.sh
+```
 \#!/bin/bash
 if [ $USER = Ram ]
 then
@@ -694,16 +617,14 @@ else
 echo "Sorry, you are not allowed here"
 fi
 ```
-
 $ chmod 755 elifcheck.sh
- 
-$ ./elifcheck.sh 
-## OUTPUT
 
+$ ./elifcheck.sh
 
-# testing compound comparisons
-cat> ifcompound.sh 
-```bash
+### OUTPUT
+### testing compound comparisons
+cat> ifcompound.sh
+```
 \#!/bin/bash
 if [ -d $HOME ] && [ -w $HOME ]
 then
@@ -712,13 +633,12 @@ else
 echo "I cannot write to the file"
 fi
 ```
-$ chmod 755 ifcompound.sh
-$ ./ifcompound.sh 
-## OUTPUT
+$ chmod 755 ifcompound.sh $ ./ifcompound.sh
 
-# using the case command
-cat >casecheck.sh 
-```bash
+### OUTPUT
+### using the case command
+cat >casecheck.sh
+```
 case $USER in
 Ram | Robert)
 echo "Welcome, $USER"
@@ -731,12 +651,12 @@ echo "$USER, Do not forget to log off when you're done";;
 echo "Sorry, you are not allowed here";;
 esac
 ```
-$ chmod 755 casecheck.sh 
- 
-$ ./casecheck.sh 
- 
+$ chmod 755 casecheck.sh
+
+$ ./casecheck.sh
+
 cat > whiletest
-```bash
+```
 #!/bin/bash
 #while command test
 var1=10
@@ -747,12 +667,11 @@ var1=$[ $var1 - 1 ]
 done
 ```
 $ chmod 755 whiletest.sh
- 
+
 $ ./whiletest.sh
- 
- 
-cat untiltest.sh 
-```bash
+
+cat untiltest.sh
+```
 \#using the until command
 var1=100
 until [ $var1 -eq 0 ]
@@ -760,38 +679,22 @@ do
 echo $var1
 var1=$[ $var1 - 25 ]
 done
-``` 
+```
 $ chmod 755 untiltest.sh
- 
- 
- 
-cat forin1.sh 
-```bash
+
+cat forin1.sh
+```
 \#!/bin/bash
 \#basic for command
 for test in Alabama Alaska Arizona Arkansas California Colorado
 do
 echo The next state is $test
 done
- ```
- 
+```
 $ chmod 755 forin1.sh
- 
- 
-cat forin2.sh 
-```bash
-\#!/bin/bash
-\# another example of how not to use the for command
-for test in I don't know if this'll work
-do
-echo “word:$test”
-done
- ```
- 
-$ chmod 755 forin2.sh
- 
-cat forin2.sh 
-```bash
+
+cat forin2.sh
+```
 \#!/bin/bash
 \# another example of how not to use the for command
 for test in I don't know if this'll work
@@ -800,11 +703,23 @@ echo “word:$test”
 done
 ```
 $ chmod 755 forin2.sh
- 
-$ ./forin2.sh 
- 
-cat forin3.sh 
-```bash
+
+cat forin2.sh
+```
+\#!/bin/bash
+\# another example of how not to use the for command
+for test in I don't know if this'll work
+do
+echo “word:$test”
+done
+```
+
+$ chmod 755 forin2.sh
+
+$ ./forin2.sh
+
+cat forin3.sh
+```
 \#!/bin/bash
 \# another example of how not to use the for command
 for test in I don\'t know if "this'll" work
@@ -812,10 +727,10 @@ do
 echo "word:$test"
 done
 ```
-$ ./forin3.sh 
- 
-cat forin1.sh 
-```bash
+$ ./forin3.sh
+
+cat forin1.sh
+```
 #!/bin/bash
 # basic for command
 for test in Alabama Alaska Arizona Arkansas California Colorado
@@ -825,9 +740,9 @@ done
 ```
 $ chmod 755 forin1.sh
 
-## OUTPUT
-cat forinfile.sh 
-```bash
+### OUTPUT
+cat forinfile.sh
+```
 #!/bin/bash
 # reading values from a file
 file="cities"
@@ -836,34 +751,23 @@ do
 echo "Visit beautiful $file“
 done
 ```
-$ chmod 777 forinfile.sh
-$ cat cities
-Hyderabad
-Alampur
-Basara
-Warangal
-Adilabad
-Bhadrachalam
-Khammam
+$ chmod 777 forinfile.sh $ cat cities Hyderabad Alampur Basara Warangal Adilabad Bhadrachalam Khammam
 
-## OUTPUT
-
-
-cat forctype.sh 
-```bash
+### OUTPUT
+cat forctype.sh
+```
 #!/bin/bash
 # testing the C-style for loop
 for (( i=1; i <= 5; i++ ))
 do
 echo "The value of i is $i"
 done
-````
-$ chmod 755 forctype.sh
-$ ./forctype.sh 
-## OUTPUT
+```
+$ chmod 755 forctype.sh $ ./forctype.sh
 
-cat forctype1.sh 
-```bash
+### OUTPUT
+cat forctype1.sh
+```
 #!/bin/bash
 # multiple variables
 for (( a=1, b=5; a <= 5; a++, b-- ))
@@ -871,12 +775,11 @@ do
 echo "$a - $b"
 done
 ```
-$ chmod 755 forctype.sh
-$ ./forctype1.sh 
-## OUTPUT
+$ chmod 755 forctype.sh $ ./forctype1.sh
 
-cat fornested1.sh 
-```bash
+### OUTPUT
+cat fornested1.sh
+```
 #!/bin/bash
 # nesting for loops
 for (( a = 1; a <= 3; a++ ))
@@ -889,13 +792,12 @@ done
 done
 ```
 $ chmod 755 fornested1.sh
- 
-$ ./fornested1.sh 
- ## OUTPUT
 
- 
-cat forbreak.sh 
-```bash
+$ ./fornested1.sh
+
+### OUTPUT
+cat forbreak.sh
+```
 #!/bin/bash
 # breaking out of a for loop
 for var1 in 1 2 3 4 5
@@ -908,14 +810,14 @@ echo "Iteration number: $var1"
 done
 echo "The for loop is completed“
 ```
-## OUTPUT
 
+### OUTPUT
 $ chmod 755 forbreak.sh
- 
-$ ./forbreak.sh 
- 
-cat forbreak.sh 
-```bash
+
+$ ./forbreak.sh
+
+cat forbreak.sh
+```
 #!/bin/bash
 # breaking out of a for loop
 for var1 in 1 2 3 4 5
@@ -928,45 +830,38 @@ echo "Iteration number: $var1"
 done
 echo "The for loop is completed“
 ```
-
- 
 $ chmod 755 forcontinue.sh
- 
-$ ./forcontinue.sh 
-## OUTPUT
- 
-cat exread.sh 
-```bash
+
+$ ./forcontinue.sh
+
+### OUTPUT
+cat exread.sh
+```
 #!/bin/bash
 # testing the read command
 echo -n "Enter your name: "
 read name
 echo "Hello $name, welcome to my program. "
- ```
- 
-$ chmod 755 exread.sh 
- 
-$ ./exread.sh 
-## OUTPUT
+```
+$ chmod 755 exread.sh
 
+$ ./exread.sh
 
- cat exread1.sh
-```bash
+### OUTPUT
+cat exread1.sh
+```
 #!/bin/bash
 # testing the read command
 read -p "Enter your name: " name
 echo "Hello $name, welcome to my program. “
-``` 
-$ chmod 755 exread1.sh 
+```
+$ chmod 755 exread1.sh
 
-## OUTPUT
+### OUTPUT
+$ ./exread1.sh
 
-
-
-$ ./exread1.sh 
- 
 cat funcex.sh
-```bash
+```
 #!/bin/bash
 # trying to access script parameters inside a function
 function func {
@@ -980,15 +875,14 @@ else
 echo "Usage: badtest1 a b"
 fi
 ```
-## OUTPUT
- ./funcex.sh 
 
- 
- ./funcex.sh 1 2
+### OUTPUT
+./funcex.sh
 
- 
+./funcex.sh 1 2
+
 cat argshift.sh
-```bash
+```
 #!/bin/bash 
  while (( "$#" )); do 
   echo $1 
@@ -997,11 +891,11 @@ done
 ```
 $ chmod 777 argshift.sh
 
-## OUTPUT
+### OUTPUT
 $ ./argshift.sh 1 2 3
- 
- cat argshift1.sh
-```bash
+
+cat argshift1.sh
+```
  #/bin/bash 
  # store arguments in a special array 
 args=("$@") 
@@ -1014,11 +908,12 @@ for (( i=0;i<$ELEMENTS;i++)); do
 done
 ```
 $ chmod 777 argshift.sh
-## OUTPUT
+
+### OUTPUT
 $ ./argshift.sh 1 2 3
- 
+
 cat argshift.sh
-```bash
+```
 #!/bin/bash 
 set -x 
 while (( "$#" )); do 
@@ -1027,12 +922,12 @@ while (( "$#" )); do
 done
 set +x
 ```
-## OUTPUT
- ./argshift.sh 1 2 3
- 
- 
+
+### OUTPUT
+./argshift.sh 1 2 3
+
 cat > nc.awk
-```bash
+```
 BEGIN{}
 {
 print len=length($0),"\t",$0 
@@ -1044,9 +939,10 @@ print "total characters",chrcnt
 print "Number of Lines are",NR
 print "No of Words count:",wordcount
 }
- ```
+```
+
 cat>data.dat
-```bash
+```
 bcdfghj
 abcdfghj
 bcdfghj
@@ -1059,10 +955,10 @@ bcdfghj
 ubcdfghj
 ```
 awk -f nc.awk data.dat
-## OUTPUT 
- 
+
+### OUTPUT
 cat > palindrome.sh
-```bash
+```
 #num=545
 echo "Enter the number"
 read num
@@ -1086,8 +982,6 @@ else
 	echo "Number is NOT palindrome"
 fi
 ```
-## OUTPUT 
 
-
-# RESULT:
+## RESULT:
 The Commands are executed successfully.
